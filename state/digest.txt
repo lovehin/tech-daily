@@ -1,0 +1,114 @@
+# 候选素材 2026-12-26 · 181 条
+来源： Hacker News=39 | GitHub Trending=14 | 少数派=10 | 爱范儿=20 | IT之家=20 | Ars Technica=20 | WIRED=20 | Solidot=20 | The Verge=10 | The Register=20 | GitHub Blog=10 | TechCrunch=失败: HTTPSConnectionPool(host='techcrunch.com', port=443): Max retries exceeded with url: /feed/ (Caused by ProxyError('Cannot connect to proxy.', ConnectionResetError(104, 'Connection reset by peer')))
+
+## Hacker News 头版（按分数）
+- [1807分] Open-source AI backers are organizing for a Washington fight | https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+- [1554分] Tell HN: Merry Christmas | https://news.ycombinator.com/item?id=51039205
+- [1422分] Shellvetica | https://eieio.games/shellvetica/
+- [1308分] Getting Started with Open Models | https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
+- [1160分] Opus had silently removed full protein sequences from our mutation SFT data | https://twitter.com/wufang40615703/status/2136311263143874671
+- [937分] Dutch court orders Meta to halt sales of smart glasses in the Netherlands | https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/
+- [652分] Backdoor in upstream anacron since Dec 2025 | https://www.openwall.com/lists/oss-security/2026/12/24/12
+- [529分] An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs | https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+- [425分] Opus disagreed with my decisions changed my project and lied about it | https://twitter.com/ky__zo/status/2136193907243286847
+- [394分] A full 0-click AirDrop chain from a TLS bug | https://calif.io/research/airdrop
+- [307分] The hard problem of consciousness doesn't correlate with anything | https://www.astralcodexten.com/p/the-hard-problem-of-consciousness
+- [283分] The Grug Brained Developer | https://grugbrain.dev/
+- [280分] The CIA Station in Mexico: The Last JFK Assassination Records Secrets | https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records
+- [253分] Show HN: Say Sans – see how English sounds | https://adam.am/saysans/
+- [241分] What's New in Ruby 4.1 | https://nithinbekal.com/posts/ruby-4-1/
+- [218分] The IBM mainframe: How it runs and why it survives (2023) | https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/
+- [199分] For decades, he unclogged Mexico City's sewers. No one wants to replace him | https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html
+- [196分] I built a live commentator for my kids' table hockey game | https://simedw.com/2026/12/23/tinyrink-ice-hockey/
+
+## GitHub Trending 今日
+- ccch1mneyyy/dsh-Go（Dart · +2,386 stars today）— dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 | https://github.com/ccch1mneyyy/dsh-Go
+- google-gemini/demolab（JavaScript · +882 stars today）— Skills, prompts, and scripts used to build and reproduce Gemini model demos | https://github.com/google-gemini/demolab
+- alibaba/open-code-review（Go · +455 stars today）— Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: det | https://github.com/alibaba/open-code-review
+- mlflow/mlflow（Python · +95 stars today）— The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all | https://github.com/mlflow/mlflow
+- nextlevelbuilder/ui-ux-pro-max-skill（Python · +1,963 stars today）— An AI skill that provides design intelligence for building professional UI/UX across multiple platfo | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- kalil0321/reverse-api-engineer（Python · +1,522 stars today）— Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and Open | https://github.com/kalil0321/reverse-api-engineer
+- Gamer92000/echo-dot-assist（C · +293 stars today）— Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps | https://github.com/Gamer92000/echo-dot-assist
+- ccch1mneyyy/dsh-TUI（TypeScript · +55 stars today）— DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smoo | https://github.com/ccch1mneyyy/dsh-TUI
+- pydantic/monty（Rust · +281 stars today）— A secure Python sandbox, written in Rust, for code written by AI. | https://github.com/pydantic/monty
+- armanlife/arman-vpn-client（Go · +396 stars today）— Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla accoun | https://github.com/armanlife/arman-vpn-client
+- thesysdev/openui（TypeScript · +301 stars today）— The Open Standard for Generative UI | https://github.com/thesysdev/openui
+- BerriAI/litellm（Python · +267 stars today）— The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native)  | https://github.com/BerriAI/litellm
+- 0x0funky/agent-sprite-forge（Python · +127 stars today）— Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you  | https://github.com/0x0funky/agent-sprite-forge
+- pingdotgg/t3code（TypeScript · +1,283 stars today）— The best way to control Claude Code, Codex and more from any computer or phone | https://github.com/pingdotgg/t3code
+
+## 少数派（10 条）
+- 本周看什么 | 最近值得一看的 10 部作品 — ☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ... 查看全文 | https://sspai.com/post/121577
+- 城市漫步指南：如果在神户悠闲地「生活」一天 — 2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文 | https://sspai.com/post/121353
+- 怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm — 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文 | https://sspai.com/post/119962
+- 派早报：腾讯混元发布 Hy4.1 flash 模型等 — 智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文 | https://sspai.com/post/121513
+- 30 岁开始的养老计划，为了 80 岁还能独立拉屎 — 我想了半天，觉得无论如何，得能自己上厕所。 查看全文 | https://sspai.com/post/121231
+- 给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？ — 如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文 | https://sspai.com/post/121329
+
+## IT之家（20 条）
+- AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米 — IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而 | https://www.ithome.com/1/047/762.htm
+- 七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神” — IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其 定价为 3999 元 ，持平同配置的“白火神” iGame X870E VULCAN W OC V14。 该主板采用 AT | https://www.ithome.com/1/047/761.htm
+- 消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版 — IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。 据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池； 独家定制天玑 9600M 竞速版 + 独显芯片  | https://www.ithome.com/1/047/757.htm
+- 全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛” — IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着 我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破 。 这意味着，在长期由少数国外公司主导的高端旋转 | https://www.ithome.com/1/047/756.htm
+- Prciz GMA-I 微动热插拔鼠标上市：nRF54L15 + PAW3955，369 元 — IT之家 12 月 25 日消息，新兴外设品牌 Prciz 即将于今晚 20:00 开始销售其首款鼠标产品 GMA-I。这一型号 采用中小尺寸对称模具 ，主键微动支持热插拔更换，实际到手价 369 元。 GMA-I 三维 114.5 × 61.5 × 38.3 (mm)，腰宽 5 | https://www.ithome.com/1/047/614.htm
+- 三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒 — IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出 《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒 。 本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开， 礼盒附赠 8 款明信片 | https://www.ithome.com/1/047/755.htm
+
+## 爱范儿（20 条）
+- 什么样的辅助驾驶，才值得付费？ — 辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign
+- 揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单 — 我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign
+- 花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感 — 我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物） #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign
+- 中国智能硬件出海，过去要说服消费者，现在还要说服 AI — 中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign
+- 早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨 — · 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 · 追觅确认参加 CES 2027，但不设独立展台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr）， | https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign
+- 2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢 — 不换壳的第六年，极氪继续给 001 加东西。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign
+
+## Solidot（20 条）
+- 招商银行否认客户信息泄漏 — 财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔 | https://www.solidot.org/story?sid=86256
+- 2026 年日本网络攻击受害数两倍多于 2025 年 — 安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025  | https://www.solidot.org/story?sid=86255
+- 英国实体媒介销量大幅增长 — 可能是消费者厌倦了在多个流媒体应用之间反复切换，实体媒介如 CD 和 DVD 的销量在英国出现了显著增长。乐施会（Oxfam）报告，截至 2026 年 12 月初的本财年 CD 销量比 2025/26 财年同期增长了 41%，比 2024/25 财年增长 47%；DVD 销量比去 | https://www.solidot.org/story?sid=86254
+- 大语言模型会在患者抵触时放弃安全医疗建议 — 根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外 | https://www.solidot.org/story?sid=86253
+- anacron 自 2025 年 12 月以来的版本被植入了后门 — 还记得 xz 后门事件吗？一位筋疲力尽的开源项目维护者遇到了一位热心者，没想到这位热心者别有用心。现在 anacron 项目发生了同样的情况，而且这位别有用心的人还成功了。anacron 是一个广泛使用的任务调度器，2025 年 11 月 18 日有人向维护者递交了一个补丁“an | https://www.solidot.org/story?sid=86252
+- Anthropic 新模型拒绝回答数学问题 — Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了 | https://www.solidot.org/story?sid=86251
+
+## The Verge（10 条）
+- I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good — I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of I | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
+- Jensen Huang and the dark side of the founder myth — It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and s | https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
+- Volkswagen is the canary in China’s automotive coal mine — Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential thr | https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
+- Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul — Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a "rebirth" for the poor | https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
+- Aqara’s feature-rich smart thermostat is 25 percent off for today only — If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacr | https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale
+- Meta employees knew AI answers might ‘drive traffic away from publishers’ — An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk thei | https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes
+
+## TechCrunch（0 条）
+
+## Ars Technica（20 条）
+- My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to — This holiday season, give the gift of repairability. | https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
+- Celebrate nature's wild and wacky creatures with Animal Oddballs — Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs | https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
+- A spacecraft looked back at Earth to see how to spot oceans on exoplanets — Watching Earth from spacecraft to understand what living planets look like. | https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/
+- The best tech of 2026 wasn't the stuff companies wanted me to buy — Cheap hardware, custom firmware, and the enduring joy of doing it yourself. | https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/
+- We made some big predictions for 2026 in spaceflight. How did we do? — We're still waiting on 14 of the 20 things we thought might happen in 2026. | https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/
+- In Memoriam: Our top 12 Clint Eastwood films — Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies. | https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/
+
+## The Register（20 条）
+- BOFH: O Christmas tree, O Christmas tree, how lethal are your branches — God rest ye merry gentlemen. Until 3am | https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958
+- Dutch court bans Meta 'pervert glasses' — He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans t | https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437
+- ARTEX agents posed as an Air Force colonel to self-register on a DoD platform — AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests | https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
+- South Korean memory giant SK Hynix earmarks $10B for AI expansion — Oh, you thought this was good news for memory pricing? Check back in three to five years | https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424
+- Apply mitigations now for this unpatched Windows SMB bug — Publicly disclosed, but no known exploitation - yet | https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418
+- Curiosity rover breaks Opportunity's record for longest operating Mars surface mission — Teenage trundlebot likes a nap or two, but still sending home the science | https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410
+
+## WIRED（20 条）
+- 4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro — Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBoo | https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/
+- Element Roku TV Smart Projector Review: Simply Budget — The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy | https://www.wired.com/review/element-roku-tv-smart-projector/
+- Folding Phones Finally Broke Through in 2026 — Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost. | https://www.wired.com/story/expired-tired-wired-foldable-phones/
+- The Year Every Brand Promised to Solve Your Scrolling Problem — In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yar | https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/
+- Everything to Look for When Buying a New Laptop Right Now — Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one  | https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/
+- This Is What a Quantum Guitar Sounds Like — A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it  | https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/
+
+## GitHub Blog（10 条）
+- What if your data analytics agent can learn in between requests? — This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appe | https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
+- Highlights from Git 2.98 — Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the pr | https://blog.github.com/open-source/git/highlights-from-git-2-98/
+- These are the Copilot skills GitHub employees use every day — Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot ski | https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/
+- Adding custom CodeQL queries to Code Scanning — Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning a | https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
+- How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day — Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automa | https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
+- How to use evals to make GitHub Copilot more effective — This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more e | https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/
+
+完整 JSON：/volume1/workspace/code/tech-daily/state/candidates.json

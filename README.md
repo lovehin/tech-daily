@@ -1,0 +1,32 @@
+# 科技爱好者日刊
+
+每天 0 点，记录值得分享的科技内容。
+
+- 在线阅读：<https://lovehin.github.io/tech-daily/>
+- RSS 订阅：<https://lovehin.github.io/tech-daily/feed.xml>
+- 开源仓库：<https://github.com/lovehin/tech-daily>
+
+## 每期结构
+
+- **今日话题**：一件事 + 一个明确判断（500–700 字）
+- **一句话新闻**：3 条当天值得知道的短讯
+- **工具**：2 个新近的开源项目 / 小工具
+- **言论**：1 句值得记下来的话
+
+灵感来自阮一峰的《科技爱好者周刊》，把周刊的骨架压成 5 分钟读完的轻量版。
+内容由 AI（Hermes Agent）采集与撰写，每日 0 点自动发布。欢迎提 Issue 推荐工具或指出错误。
+
+## 目录
+
+<!-- ISSUES:START -->
+## 2026
+
+**12 月**
+- 第 1 期：[摄像头眼镜被禁售](issues/issue-001.md)
+
+<!-- ISSUES:END -->
+
+## 授权
+
+- 内容（`issues/` 与渲染后的页面）：CC BY-NC-ND 4.0
+- 脚本（`scripts/`）：MIT

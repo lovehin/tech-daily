@@ -1,0 +1,46 @@
+:root{--fg:#1b1b1b;--muted:#6b7280;--accent:#c2410c;--border:#e7e5e4;--soft:#fafaf9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:17px;line-height:1.85}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{padding:36px 0 18px;border-bottom:1px solid var(--border)}
+.brand{font-size:22px;font-weight:700;letter-spacing:.06em;color:var(--fg)}
+.tagline{margin:4px 0 0;color:var(--muted);font-size:14px}
+nav.top{margin-top:12px;display:flex;gap:18px;font-size:14px}
+nav.top a{color:var(--muted)}
+nav.top a:hover{color:var(--accent)}
+main{padding:6px 0 30px}
+h1.issue-title{font-size:28px;line-height:1.4;margin:30px 0 8px;letter-spacing:.01em}
+.meta{margin:0 0 26px;color:var(--muted);font-size:14px}
+article h2{font-size:20px;margin:36px 0 12px;padding-left:10px;border-left:3px solid var(--accent);line-height:1.4}
+article h3{font-size:17px;margin:24px 0 8px}
+article p{margin:0 0 14px}
+article ul,article ol{padding-left:1.4em;margin:0 0 14px}
+article li{margin:4px 0}
+article blockquote{margin:18px 0;padding:2px 0 2px 14px;border-left:2px solid var(--border);color:#374151}
+article blockquote p{margin:0 0 4px}
+article code{background:var(--soft);padding:1px 4px;border-radius:4px;font-size:.9em}
+article pre{background:var(--soft);padding:12px 14px;border-radius:8px;overflow:auto}
+article img{max-width:100%;height:auto;border-radius:6px}
+article hr{border:0;border-top:1px solid var(--border);margin:28px 0}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:44px 0 0;padding-top:18px;border-top:1px solid var(--border);font-size:14px}
+.pager a{color:var(--muted)}
+.pager .grow{flex:1}
+.pager .next{text-align:right}
+footer.site{margin-top:10px;padding:22px 0 46px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer.site a{color:var(--muted)}
+/* index */
+.hero{padding:44px 0 6px}
+.hero h1{font-size:30px;margin:0 0 8px;letter-spacing:.06em}
+.hero p{margin:0;color:var(--muted)}
+.archive h2{font-size:15px;font-weight:600;color:var(--muted);margin:34px 0 8px;letter-spacing:.04em}
+.archive ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+.archive li{display:flex;align-items:baseline;gap:12px;padding:11px 2px;border-bottom:1px solid var(--border)}
+.archive .no{flex:none;width:4.5em;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.archive .t{flex:1;font-size:16.5px}
+.archive .d{flex:none;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.leadbox{margin:26px 0 6px;padding:14px 16px;background:var(--soft);border:1px solid var(--border);border-radius:8px;font-size:14px;color:var(--muted)}
+.leadbox a{font-weight:600}
+@media (max-width:560px){body{font-size:16.5px}h1.issue-title{font-size:24px}.archive .d{display:none}}

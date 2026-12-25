@@ -1,0 +1,5 @@
+state/candidates.json
+drafts/
+__pycache__/
+*.pyc
+.DS_Store

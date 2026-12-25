@@ -99,6 +99,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("draft", help="草稿 Markdown 路径")
     ap.add_argument("--no-push", action="store_true")
+    ap.add_argument("--date", help="覆盖今天的日期（YYYY-MM-DD，仅测试/补发用）")
     args = ap.parse_args()
 
     draft_path = Path(args.draft)
@@ -108,7 +109,7 @@ def main() -> int:
     text = draft_path.read_text(encoding="utf-8").strip("\n")
     lines = text.splitlines()
 
-    today = datetime.now(CST).date()
+    today = datetime.strptime(args.date, "%Y-%m-%d").date() if args.date else datetime.now(CST).date()
     today_tuple = (today.year, today.month, today.day)
 
     issues = existing_issues()

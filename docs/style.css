@@ -23,7 +23,8 @@ article blockquote{margin:18px 0;padding:2px 0 2px 14px;border-left:2px solid va
 article blockquote p{margin:0 0 4px}
 article code{background:var(--soft);padding:1px 4px;border-radius:4px;font-size:.9em}
 article pre{background:var(--soft);padding:12px 14px;border-radius:8px;overflow:auto}
-article img{max-width:100%;height:auto;border-radius:6px}
+article img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--border)}
+article p>em:only-child{display:block;color:var(--muted);font-size:13.5px;font-style:normal;margin:-6px 0 18px}
 article hr{border:0;border-top:1px solid var(--border);margin:28px 0}
 .pager{display:flex;justify-content:space-between;gap:12px;margin:44px 0 0;padding-top:18px;border-top:1px solid var(--border);font-size:14px}
 .pager a{color:var(--muted)}

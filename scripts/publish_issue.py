@@ -34,6 +34,7 @@ CST = timezone(timedelta(hours=8))
 TITLE_RE = re.compile(r"^#\s*科技爱好者日刊（第\s*(\d+)\s*期）：(.+?)\s*$")
 DATE_RE = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日")
 URL_RE = re.compile(r"https?://[^\s<>()（）【】\[\]\"'`,，。；;]+")
+IMG_MD_RE = re.compile(r"!\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 REQUIRED = ["今日话题", "一句话新闻", "工具", "言论"]
 
 UA = (
@@ -152,18 +153,28 @@ def main() -> int:
             errors.append(f"缺少小节：## {sec}")
 
     n_cjk = cjk_count(text)
-    if n_cjk < 800:
-        errors.append(f"汉字只有 {n_cjk}，太少（目标 1000–1500，下限 800）")
-    if n_cjk > 1900:
-        errors.append(f"汉字 {n_cjk}，太长（目标 1000–1500，上限 1900）")
+    if n_cjk < 1100:
+        errors.append(f"汉字只有 {n_cjk}，太少（目标 1200–1700，下限 1100）")
+    if n_cjk > 2600:
+        errors.append(f"汉字 {n_cjk}，太长（目标 1200–1700，上限 2600）")
 
     if re.search(r"(TODO|TBD|待补|占位|XXX)", text):
         errors.append("草稿里还有占位符")
 
+    img_urls = [u.strip() for u in IMG_MD_RE.findall(text)]
     urls = [u.rstrip(".,;:!?") for u in URL_RE.findall(text)]
-    urls = list(dict.fromkeys(urls))
-    if len(urls) < 4:
-        errors.append(f"外链只有 {len(urls)} 个，至少要有 4 个")
+    urls = list(dict.fromkeys(u for u in urls if u not in img_urls))
+    if len(urls) < 5:
+        errors.append(f"外链只有 {len(urls)} 个，至少要有 5 个")
+    if len(img_urls) < 2:
+        errors.append(f"配图只有 {len(img_urls)} 张，至少要有 2 张")
+    for iu in img_urls:
+        if iu.startswith(SITE_URL + "/"):
+            rel = iu[len(SITE_URL) + 1:]
+            if not (ROOT / "docs" / rel).exists():
+                errors.append(f"图片文件不存在：docs/{rel}")
+        elif not iu.startswith("http"):
+            errors.append(f"图片地址必须是绝对地址：{iu}")
 
     # 30 天内用过的链接
     cutoff = today - timedelta(days=30)
@@ -171,6 +182,8 @@ def main() -> int:
     for it in issues:
         if it["date"] and datetime(*it["date"]).date() >= cutoff:
             for u in URL_RE.findall(it["text"]):
+                if f"{SITE_URL}/images/" in u:
+                    continue
                 used.add(norm_url(u))
     dup = [u for u in urls if norm_url(u) in used]
 

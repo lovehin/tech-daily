@@ -55,7 +55,8 @@ article blockquote{margin:18px 0;padding:2px 0 2px 14px;border-left:2px solid va
 article blockquote p{margin:0 0 4px}
 article code{background:var(--soft);padding:1px 4px;border-radius:4px;font-size:.9em}
 article pre{background:var(--soft);padding:12px 14px;border-radius:8px;overflow:auto}
-article img{max-width:100%;height:auto;border-radius:6px}
+article img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--border)}
+article p>em:only-child{display:block;color:var(--muted);font-size:13.5px;font-style:normal;margin:-6px 0 18px}
 article hr{border:0;border-top:1px solid var(--border);margin:28px 0}
 .pager{display:flex;justify-content:space-between;gap:12px;margin:44px 0 0;padding-top:18px;border-top:1px solid var(--border);font-size:14px}
 .pager a{color:var(--muted)}
@@ -76,6 +77,32 @@ footer.site a{color:var(--muted)}
 .leadbox{margin:26px 0 6px;padding:14px 16px;background:var(--soft);border:1px solid var(--border);border-radius:8px;font-size:14px;color:var(--muted)}
 .leadbox a{font-weight:600}
 @media (max-width:560px){body{font-size:16.5px}h1.issue-title{font-size:24px}.archive .d{display:none}}
+"""
+
+
+def transform_html(body_html: str) -> str:
+    """外链：新窗口打开 + nofollow；图片：懒加载。"""
+
+    def a_repl(m):
+        href = m.group(1)
+        if href.startswith(("http://", "https://")) and SITE_URL not in href:
+            return f'<a href="{href}" target="_blank" rel="noopener nofollow">'
+        return m.group(0)
+
+    body_html = re.sub(r'<a href="([^"]+)"', a_repl, body_html)
+
+    def img_repl(m):
+        tag = m.group(0)
+        if "loading=" in tag:
+            return tag
+        if tag.endswith("/>"):
+            return tag[:-2] + ' loading="lazy" />'
+        return tag[:-1] + ' loading="lazy">'
+
+    return re.sub(r"<img [^>]+>", img_repl, body_html)
+
+
+FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#c2410c"/><text x="32" y="45" text-anchor="middle" font-size="36" font-weight="700" fill="#ffffff" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">日</text></svg>
 """
 
 
@@ -111,7 +138,7 @@ def parse_issue(path: Path):
         "date_str": f"{date[0]}年{date[1]}月{date[2]}日",
         "date_iso": f"{date[0]:04d}-{date[1]:02d}-{date[2]:02d}",
         "body": body,
-        "html": markdown.markdown(body, extensions=["extra", "sane_lists"]),
+        "html": transform_html(markdown.markdown(body, extensions=["extra", "sane_lists"])),
     }
 
 
@@ -129,6 +156,7 @@ def head(title: str, desc: str, canonical: str, extra: str = "") -> str:
 <meta name="description" content="{html.escape(desc, quote=True)}">
 <link rel="canonical" href="{canonical}">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="{SITE_URL}/feed.xml">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{html.escape(title, quote=True)}">
@@ -335,6 +363,7 @@ def main() -> int:
 
     DOCS_DIR.mkdir(exist_ok=True)
     (DOCS_DIR / "style.css").write_text(CSS, encoding="utf-8")
+    (DOCS_DIR / "favicon.svg").write_text(FAVICON, encoding="utf-8")
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     for i, it in enumerate(issues):

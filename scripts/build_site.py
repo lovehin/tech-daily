@@ -85,18 +85,19 @@ def transform_html(body_html: str) -> str:
 
     def a_repl(m):
         href = m.group(1)
+        rest = m.group(2)
         if href.startswith(("http://", "https://")) and SITE_URL not in href:
-            return f'<a href="{href}" target="_blank" rel="noopener nofollow">'
+            return f'<a href="{href}"{rest} target="_blank" rel="noopener nofollow">'
         return m.group(0)
 
-    body_html = re.sub(r'<a href="([^"]+)"', a_repl, body_html)
+    body_html = re.sub(r'<a href="([^"]+)"([^>]*)>', a_repl, body_html)
 
     def img_repl(m):
         tag = m.group(0)
         if "loading=" in tag:
             return tag
-        if tag.endswith("/>"):
-            return tag[:-2] + ' loading="lazy" />'
+        if tag.endswith(" />"):
+            return tag[:-3] + ' loading="lazy" />'
         return tag[:-1] + ' loading="lazy">'
 
     return re.sub(r"<img [^>]+>", img_repl, body_html)

@@ -64,10 +64,10 @@ Semafor 报道，研究者、非营利组织与企业正在讨论如何向美国
 
 ## 言论
 
-> some things you can’t learn about a decentralized network until enough people are using it.
+> 有些关于去中心化网络的事，直到足够多的人在用，你才会明白。
 
 —— [Freenet 创始人 Ian Clarke](https://freenet.org/about/news/freenet-1-0/)
 
-> We’re in coalition-building mode
+> 我们现在处于“结盟”模式。
 
 —— [Finney Foundation 执行董事 Conner Brown，见 Semafor](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)

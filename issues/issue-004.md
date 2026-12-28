@@ -64,10 +64,10 @@ Rust 与 TypeScript 两套增量 Markdown 解析实现，专门照顾 AI 逐字�
 
 ## 言论
 
-> While ECI captures overall capability, individual benchmarks diverge sharply from this trend.
+> ECI 能反映总体能力，但各个单项基准的表现与这一趋势相去甚远。
 
 —— [Epoch AI：笔记本上的开放模型](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 
-> In an emergency where radioactive metal exposure is involved, every minute matters.
+> 在涉及放射性金属暴露的紧急情况下，每一分钟都很关键。
 
 —— [研究负责人 Sascha Goonewardena，密歇根大学医学中心](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)

@@ -68,10 +68,10 @@ Pydantic 用 Rust 写的 Python 沙箱，供 AI 运行生成的代码。默认�
 
 ## 言论
 
-> we are disintermediating websites
+> 我们正在把网站“去中间化”。
 
 —— [Meta 员工在诉讼文件中的表述，见 The Verge](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
 
-> “This research was really about looking at Earth as if you had never seen it before, you didn’t know what was there.”
+> 这项研究真正想做的，是像从没见过地球一样去看它——你根本不知道那里有什么。
 
 —— [NASA 行星科学家 Amy Simon，见 NASA 报道](https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/)

@@ -10,6 +10,7 @@ from __future__ import annotations
 import html
 import json
 import re
+import subprocess
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 from pathlib import Path
@@ -524,7 +525,7 @@ def render_about(issues) -> str:
         faq_html.append(f"<h3>{html.escape(q)}</h3><p>{html.escape(a)}</p>")
     faq_html.append("</section>")
     about_url = f"{SITE_URL}/about.html"
-    last = issues[-1]["date_iso"] if issues else "2026-12-25"
+    last = git_last_date("content/about.md") or (issues[-1]["date_iso"] if issues else "2026-12-25")
     ld = [ld_graph(
         org_obj(), person_obj(), website_obj(),
         {"@type": "AboutPage", "@id": about_url + "#about", "url": about_url,
@@ -627,13 +628,26 @@ def render_json_feed(issues) -> str:
     return json.dumps(feed, ensure_ascii=False, indent=2) + "\n"
 
 
+def git_last_date(rel_path: str) -> str | None:
+    """取某个文件最后一次提交的日期（YYYY-MM-DD），不改内容就别动 lastmod。"""
+    try:
+        out = subprocess.check_output(
+            ["git", "log", "-1", "--format=%cs", "--", rel_path],
+            cwd=str(ROOT), text=True, stderr=subprocess.DEVNULL,
+        ).strip()
+        return out or None
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def render_sitemap(issues) -> str:
     last = issues[-1]["date_iso"] if issues else "2026-12-25"
+    about_last = git_last_date("content/about.md") or last
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
         f"  <url><loc>{SITE_URL}/</loc><lastmod>{last}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>",
-        f"  <url><loc>{SITE_URL}/about.html</loc><lastmod>{last}</lastmod><priority>0.6</priority></url>",
+        f"  <url><loc>{SITE_URL}/about.html</loc><lastmod>{about_last}</lastmod><priority>0.6</priority></url>",
     ]
     for it in sorted(issues, key=lambda x: x["number"], reverse=True):
         lines.append("  <url>")

@@ -26,6 +26,8 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 import requests
 
+from netutil import ensure_network
+
 ROOT = Path(__file__).resolve().parents[1]
 ISSUES_DIR = ROOT / "issues"
 CANDIDATES = ROOT / "state" / "candidates.json"
@@ -103,6 +105,7 @@ def main() -> int:
     ap.add_argument("--no-push", action="store_true")
     ap.add_argument("--date", help="覆盖今天的日期（YYYY-MM-DD，仅测试/补发用）")
     args = ap.parse_args()
+    ensure_network()
 
     draft_path = Path(args.draft)
     if not draft_path.exists():

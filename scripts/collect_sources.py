@@ -20,6 +20,8 @@ from xml.etree import ElementTree as ET
 
 import requests
 
+from netutil import ensure_network
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT_PATH = ROOT / "state" / "candidates.json"
 CST = timezone(timedelta(hours=8))
@@ -186,6 +188,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--quiet", action="store_true")
     args = ap.parse_args()
+    ensure_network()
 
     all_items = []
     stats = {}

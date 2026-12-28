@@ -170,7 +170,7 @@ def org_obj() -> dict:
         "@id": ORG_ID,
         "name": SITE_NAME,
         "url": SITE_URL + "/",
-        "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/favicon.svg", "width": 64, "height": 64},
+        "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/logo.png", "width": 512, "height": 512},
         "founder": {"@id": PERSON_ID},
         "sameAs": [REPO_URL, AUTHOR_URL],
     }
@@ -369,6 +369,7 @@ def head(*, title: str, desc: str, canonical: str, og_type: str = "website",
     lines += [
         '<link rel="stylesheet" href="style.css">',
         '<link rel="icon" href="favicon.svg" type="image/svg+xml">',
+        '<link rel="manifest" href="manifest.webmanifest">',
         f'<link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="{SITE_URL}/feed.xml">',
         f'<link rel="alternate" type="application/feed+json" title="{SITE_NAME}" href="{SITE_URL}/feed.json">',
         f'<meta property="og:site_name" content="{SITE_NAME}">',
@@ -732,6 +733,48 @@ def render_llms_full(issues) -> str:
     return "\n".join(parts) + "\n"
 
 
+def load_cjk_font(size: int):
+    for p in FONT_CANDIDATES:
+        if Path(p).exists():
+            try:
+                return ImageFont.truetype(p, size)
+            except Exception:  # noqa: BLE001
+                continue
+    return None
+
+
+def write_logo() -> None:
+    """生成 512×512 的 logo.png（Organization logo / manifest 用）。"""
+    out = DOCS_DIR / "logo.png"
+    im = Image.new("RGB", (512, 512), "#c2410c")
+    d = ImageDraw.Draw(im)
+    f = load_cjk_font(300)
+    if f is None:
+        return
+    bb = d.textbbox((0, 0), "日", font=f)
+    w, h = bb[2] - bb[0], bb[3] - bb[1]
+    d.text(((512 - w) / 2 - bb[0], (512 - h) / 2 - bb[1]), "日", font=f, fill="#ffffff")
+    im.save(out, "PNG", optimize=True)
+
+
+def write_manifest() -> None:
+    data = {
+        "name": SITE_NAME,
+        "short_name": "科技日刊",
+        "description": SITE_DESC,
+        "start_url": "./",
+        "scope": "./",
+        "display": "standalone",
+        "background_color": "#ffffff",
+        "theme_color": "#c2410c",
+        "icons": [
+            {"src": "logo.png", "sizes": "512x512", "type": "image/png"},
+            {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"},
+        ],
+    }
+    (DOCS_DIR / "manifest.webmanifest").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def write_site_og() -> None:
     """生成站点默认分享图 docs/og/site.jpg（1200×630）。"""
     out = DOCS_DIR / "og" / "site.jpg"
@@ -832,6 +875,8 @@ def main() -> int:
     (DOCS_DIR / "favicon.svg").write_text(FAVICON, encoding="utf-8")
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
     (DOCS_DIR / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
+    write_logo()
+    write_manifest()
     write_site_og()
 
     for i, it in enumerate(issues):

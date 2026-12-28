@@ -1,0 +1,22 @@
+{
+ "name": "科技爱好者日刊",
+ "short_name": "科技日刊",
+ "description": "科技爱好者日刊：每天 0 点更新的中文科技日刊。每期 5–7 分钟：今日话题、一句话新闻、工具与言论，每条附原文链接。",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#c2410c",
+ "icons": [
+  {
+   "src": "logo.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

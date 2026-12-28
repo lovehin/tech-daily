@@ -1,8 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lovehin.github.io/tech-daily/</loc></url>
-  <url><loc>https://lovehin.github.io/tech-daily/issue-004.html</loc></url>
-  <url><loc>https://lovehin.github.io/tech-daily/issue-003.html</loc></url>
-  <url><loc>https://lovehin.github.io/tech-daily/issue-002.html</loc></url>
-  <url><loc>https://lovehin.github.io/tech-daily/issue-001.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://lovehin.github.io/tech-daily/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lovehin.github.io/tech-daily/about.html</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
+  <url>
+    <loc>https://lovehin.github.io/tech-daily/issue-004.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-004/laptop-model.jpg</image:loc><image:title>笔记本与开放模型研究配图</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-004/sprite-forge.jpg</image:loc><image:title>二维游戏角色工具项目预览</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-004/stream-markdown.jpg</image:loc><image:title>流式 Markdown 项目预览</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://lovehin.github.io/tech-daily/issue-003.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-003/freenet.jpg</image:loc><image:title>Freenet 项目预览</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-003/horizon.jpg</image:loc><image:title>Horizon 项目预览</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-003/c-portify.jpg</image:loc><image:title>C-Portify 项目预览</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://lovehin.github.io/tech-daily/issue-002.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-002/meta-publishers.jpg</image:loc><image:title>网站与 AI 答案的争议</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-002/monty.jpg</image:loc><image:title>Monty 项目预览</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-002/echo-dot-assist.jpg</image:loc><image:title>echo-dot-assist 项目预览</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://lovehin.github.io/tech-daily/issue-001.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-001/glasses.jpg</image:loc><image:title>Ray-Ban Meta 智能眼镜</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-001/nvidia.jpg</image:loc><image:title>黄仁勋</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-001/reverse-api-engineer.jpg</image:loc><image:title>reverse-api-engineer</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-001/say-sans.jpg</image:loc><image:title>Say Sans 字体</image:title></image:image>
+  </url>
 </urlset>

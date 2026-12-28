@@ -1,0 +1,22 @@
+# 科技爱好者日刊
+
+> 每天 0 点（北京时间）更新的中文科技日刊，每期约 1,200–1,700 字：今日话题、一句话新闻、工具、言论。
+
+《科技爱好者日刊》每天精选值得分享的科技内容：1 个今日话题、4 条一句话新闻、3 个工具、2 句言论，每条都附原文链接。每天北京时间 0:00 发布，往期全部免费在线阅读。
+
+- 网站：https://lovehin.github.io/tech-daily/
+- 全部往期：https://lovehin.github.io/tech-daily/
+- RSS：https://lovehin.github.io/tech-daily/feed.xml
+- JSON Feed：https://lovehin.github.io/tech-daily/feed.json
+- 关于：https://lovehin.github.io/tech-daily/about.html
+- GitHub：https://github.com/lovehin/tech-daily
+- 授权：CC BY-NC-ND 4.0（内容） / MIT（代码）
+
+## 最新一期
+- [第 4 期：旧模型会走进笔记本](https://lovehin.github.io/tech-daily/issue-004.html)
+
+## 往期
+- [第 4 期：旧模型会走进笔记本](https://lovehin.github.io/tech-daily/issue-004.html)
+- [第 3 期：没有服务器的网络](https://lovehin.github.io/tech-daily/issue-003.html)
+- [第 2 期：答案不能吃掉出处](https://lovehin.github.io/tech-daily/issue-002.html)
+- [第 1 期：摄像头眼镜被禁售](https://lovehin.github.io/tech-daily/issue-001.html)

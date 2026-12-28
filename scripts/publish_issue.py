@@ -243,6 +243,31 @@ def main() -> int:
             print("FAIL: git push 三次都失败（本地已提交）")
             return 1
 
+    # 通知 IndexNow：等 GitHub Pages 部署好（最多 150 秒），失败不影响发布
+    if pushed:
+        issue_u = f"{SITE_URL}/issue-{number:03d}.html"
+        try:
+            deadline = time.time() + 150
+            live = False
+            while time.time() < deadline:
+                try:
+                    if requests.get(issue_u, timeout=10).status_code == 200:
+                        live = True
+                        break
+                except Exception:  # noqa: BLE001
+                    pass
+                time.sleep(10)
+            if live:
+                ix = subprocess.run(
+                    [sys.executable, str(ROOT / "scripts" / "indexnow.py"), issue_u, f"{SITE_URL}/"],
+                    cwd=ROOT, capture_output=True, text=True, timeout=60,
+                )
+                print("IndexNow:", (ix.stdout or ix.stderr or "").strip()[:200])
+            else:
+                print("IndexNow: 页面 150 秒内未上线，跳过（可稍后跑 scripts/indexnow.py 补交）")
+        except Exception as e:  # noqa: BLE001
+            print("IndexNow 提交出错（已忽略）：", e)
+
     print(json.dumps({
         "published": number,
         "title": f"科技爱好者日刊（第 {number} 期）：{topic}",

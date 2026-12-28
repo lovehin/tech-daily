@@ -1,22 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>科技爱好者日刊</title>
     <link>https://lovehin.github.io/tech-daily/</link>
-    <description>每天 0 点，记录值得分享的科技内容。</description>
+    <description>科技爱好者日刊：每天 0 点更新的中文科技日刊。每期 5–7 分钟：今日话题、一句话新闻、工具与言论，每条附原文链接。</description>
     <language>zh-CN</language>
+    <copyright>© 2026 科技爱好者日刊 · CC BY-NC-ND 4.0</copyright>
+    <generator>tech-daily build_site.py</generator>
+    <image>
+      <url>https://lovehin.github.io/tech-daily/og/site.jpg</url>
+      <title>科技爱好者日刊</title>
+      <link>https://lovehin.github.io/tech-daily/</link>
+    </image>
     <atom:link href="https://lovehin.github.io/tech-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <ttl>60</ttl>
     <item>
       <title>科技爱好者日刊（第 4 期）：旧模型会走进笔记本</title>
       <link>https://lovehin.github.io/tech-daily/issue-004.html</link>
       <guid isPermaLink="true">https://lovehin.github.io/tech-daily/issue-004.html</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator><![CDATA[lovehin]]></dc:creator>
+      <category><![CDATA[科技]]></category>
       <description><![CDATA[<p>这里记录每天值得分享的科技内容，午夜发布。</p>
 <h2>今日话题</h2>
 <p>我曾经以为，本地跑大模型是一件很费力的事：下载一堆文件，忍受慢吞吞的输出，得到的回答还不如网页上的付费服务。现在，这个判断需要改一改。但也不能改得太过头。</p>
 <p>研究机构 <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank" rel="noopener nofollow">Epoch AI 整理了小型开放权重模型的进步</a>：从它采用的综合能力指标看，参数量低于四百亿的领先开放模型，平均在大约十一个月后追上此前的前沿水平。研究人员还在一台内存为 48GB 的 MacBook Pro 上，实际运行了几款表现靠前的模型做编程任务。这里说的是过去某个时点的前沿，不是今天的最强模型已经能原样装进每台电脑。</p>
-<p><img alt="笔记本与开放模型研究配图" src="https://lovehin.github.io/tech-daily/images/issue-004/laptop-model.jpg" loading="lazy" /></p>
+<p><img alt="笔记本与开放模型研究配图" src="https://lovehin.github.io/tech-daily/images/issue-004/laptop-model.jpg" loading="eager" fetchpriority="high" decoding="async" width="1230" height="692" /></p>
 <p><em>图：Epoch AI</em></p>
 <p>我觉得这个时间差比排行榜名次有用。在线模型会继续变强，可一年前还像奢侈品的能力，正逐渐变成能自己下载、放在本地使用的工具。假如你的资料不方便上传，或者常在断网环境里工作，旧一点的能力未必是缺点。把隐私和可用性放进选择题，结论可能与追逐最高分完全不同。</p>
 <p>但“综合能力”四个字也容易骗人。Epoch AI 指出，小型开放模型在某些编程和理科推理测试中，离前沿较近；在离线事实回忆的测试中，差距却大得多。一个模型能修改代码，并不代表它能准确记住你问的每件事实。更何况，报告验证的是有足够内存的特定笔记本，不是说随手拿一台旧电脑就能获得同样体验。</p>
@@ -34,11 +44,11 @@
 <h2>工具</h2>
 <p>1、<a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener nofollow">Agent Sprite Forge</a></p>
 <p>面向二维游戏制作的开源技能和处理工具：从确认的一张角色图出发，整理动作帧、循环和可导入游戏引擎的素材；生成环节仍依赖你选用的图像与视频模型。</p>
-<p><img alt="二维游戏角色工具项目预览" src="https://lovehin.github.io/tech-daily/images/issue-004/sprite-forge.jpg" loading="lazy" /></p>
+<p><img alt="二维游戏角色工具项目预览" src="https://lovehin.github.io/tech-daily/images/issue-004/sprite-forge.jpg" loading="lazy" decoding="async" width="1200" height="600" /></p>
 <p><em>图：Agent Sprite Forge GitHub</em></p>
 <p>2、<a href="https://github.com/toshicloud/markdown" target="_blank" rel="noopener nofollow">toshi-markdown</a></p>
 <p>Rust 与 TypeScript 两套增量 Markdown 解析实现，专门照顾 AI 逐字输出时尚未闭合的格式；适合做终端或聊天界面的开发者参考。</p>
-<p><img alt="流式 Markdown 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-004/stream-markdown.jpg" loading="lazy" /></p>
+<p><img alt="流式 Markdown 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-004/stream-markdown.jpg" loading="lazy" decoding="async" width="1200" height="600" /></p>
 <p><em>图：toshi-markdown GitHub</em></p>
 <p>3、<a href="https://github.com/saadkamal/opensky" target="_blank" rel="noopener nofollow">Opensky</a></p>
 <p>开源桌面代理，可用文字或语音指挥电脑跨窗口操作；支持云端模型和本地方案。启用点击、输入权限前，先看清它会接触哪些屏幕内容。</p>
@@ -57,11 +67,13 @@
       <link>https://lovehin.github.io/tech-daily/issue-003.html</link>
       <guid isPermaLink="true">https://lovehin.github.io/tech-daily/issue-003.html</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator><![CDATA[lovehin]]></dc:creator>
+      <category><![CDATA[科技]]></category>
       <description><![CDATA[<p>这里记录每天值得分享的科技内容，午夜发布。</p>
 <h2>今日话题</h2>
 <p>我越来越觉得，互联网最脆弱的地方不是网速，而是我们太习惯把一切交给别人托管。聊天记录在平台上，文章在平台上，连朋友能不能看到你的消息，也要看平台怎么安排。换一家公司当然有用，但如果结构不变，问题只是换了一个主人。</p>
 <p>圣诞节，<a href="https://freenet.org/about/news/freenet-1-0/" target="_blank" rel="noopener nofollow">Freenet 发布了 1.0 版本</a>。它想做的是一种不依赖中心服务器的应用网络：参与者运行节点，贡献一点带宽、存储和算力，应用的数据由网络中的用户共同承载。作者 Ian Clarke 介绍，开发者发布应用后，其他人可以直接从网络加载。现在已经有人在上面做聊天、论坛、游戏和博客。</p>
-<p><img alt="Freenet 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-003/freenet.jpg" loading="lazy" /></p>
+<p><img alt="Freenet 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-003/freenet.jpg" loading="eager" fetchpriority="high" decoding="async" width="1200" height="630" /></p>
 <p><em>图：Freenet 官网</em></p>
 <p>这件事有意思的地方，不是又多了一个“去中心化”标签。开发者说，网络已经运行了一年；这次把版本号升到 1.0，主要是对应用的向后兼容作出承诺。应用开发者最怕平台突然改接口，昨天做好的东西明天不能用。把这件事写进承诺，比喊口号实在。</p>
 <p>但是我也不想把它写成互联网的救世主。没有公司替你买服务器，不等于成本消失；成本变成许多节点各自承担。人少时，内容能否顺利找到、数据能否及时同步，都要经受现实网络的检验。创始人也承认，仍有没解决的问题和未知的漏洞，需要更多使用者才能发现。读者看见“1.0”，不该误以为它已经像成熟商业平台一样省心。</p>
@@ -79,11 +91,11 @@
 <h2>工具</h2>
 <p>1、<a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener nofollow">Horizon</a></p>
 <p>自建新闻雷达，汇集资讯、过滤重复内容，按不同主题生成简报；支持中英文输出，适合想自己决定信息来源的人。</p>
-<p><img alt="Horizon 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-003/horizon.jpg" loading="lazy" /></p>
+<p><img alt="Horizon 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-003/horizon.jpg" loading="lazy" decoding="async" width="1200" height="600" /></p>
 <p><em>图：Horizon GitHub</em></p>
 <p>2、<a href="https://github.com/1c3d1v3r/C-Portify" target="_blank" rel="noopener nofollow">C-Portify</a></p>
 <p>给设备的通孔 USB-B 接口换上 USB-C 的开源小板，提供制板文件和装配说明；需要拆机、焊接，并非直接插上就能转换。</p>
-<p><img alt="C-Portify 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-003/c-portify.jpg" loading="lazy" /></p>
+<p><img alt="C-Portify 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-003/c-portify.jpg" loading="lazy" decoding="async" width="1200" height="600" /></p>
 <p><em>图：C-Portify GitHub</em></p>
 <p>3、<a href="https://github.com/MaxGramser/homeassistant_espscreen" target="_blank" rel="noopener nofollow">Tessera</a></p>
 <p>把兼容的 ESP32 彩色触屏做成 Home Assistant 房间控制面板，带可视化编辑器；动手前先核对屏幕型号。</p>
@@ -102,11 +114,13 @@
       <link>https://lovehin.github.io/tech-daily/issue-002.html</link>
       <guid isPermaLink="true">https://lovehin.github.io/tech-daily/issue-002.html</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator><![CDATA[lovehin]]></dc:creator>
+      <category><![CDATA[科技]]></category>
       <description><![CDATA[<p>这里记录每天值得分享的科技内容，午夜发布。</p>
 <h2>今日话题</h2>
 <p>我一直觉得，搜索引擎和内容网站之间有一笔隐形的交易：网站把文章放在网上，搜索引擎帮读者找到它。现在，AI 可以直接把答案写出来，读者连网页都不用打开。这笔交易还算数吗？</p>
 <p><a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank" rel="noopener nofollow">The Verge 披露了一份诉讼文件</a>。美国《Entrepreneur》杂志起诉 Meta，指控后者用其网站和图书内容训练模型。文件里，Meta 员工自己讨论过一个风险：AI 给出答案，可能把原本属于出版商的访问量截走。有人直说，平台从他们的内容中获益，却没有分享收益。</p>
-<p><img alt="网站与 AI 答案的争议" src="https://lovehin.github.io/tech-daily/images/issue-002/meta-publishers.jpg" loading="lazy" /></p>
+<p><img alt="网站与 AI 答案的争议" src="https://lovehin.github.io/tech-daily/images/issue-002/meta-publishers.jpg" loading="eager" fetchpriority="high" decoding="async" width="1280" height="853" /></p>
 <p><em>图：The Verge</em></p>
 <p>杂志方还拿出一项内部测试：据其说法，Meta AI 的回答中，只有 0.24% 附了外部引用。这是原告在诉讼中的说法，不是法院对所有 AI 产品的测量。但这个数字提醒我，问题不只是模型有没有读文章，还在于它读完之后，有没有给读者一条回去的路。</p>
 <p>过去，读者看见摘要，觉得有用，会点开出处核对上下文。现在，答案在搜索页或聊天框里就结束了。对于读者，这当然省事；对于写作的人，可能只剩下被引用的机会，却没有被看见的机会。文章生产需要记者、编辑、服务器，也需要时间。如果收益只流向答案的分发者，内容迟早会变薄。</p>
@@ -126,11 +140,11 @@
 <h2>工具</h2>
 <p>1、<a href="https://github.com/pydantic/monty" target="_blank" rel="noopener nofollow">Monty</a></p>
 <p>Pydantic 用 Rust 写的 Python 沙箱，供 AI 运行生成的代码。默认没有网络、文件系统和环境变量，宿主机能力须明确传入；适合需要控制代理代码权限的开发者。</p>
-<p><img alt="Monty 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-002/monty.jpg" loading="lazy" /></p>
+<p><img alt="Monty 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-002/monty.jpg" loading="lazy" decoding="async" width="1200" height="600" /></p>
 <p><em>图：Pydantic GitHub</em></p>
 <p>2、<a href="https://github.com/Gamer92000/echo-dot-assist" target="_blank" rel="noopener nofollow">echo-dot-assist</a></p>
 <p>把部分旧款 Echo 改成 Home Assistant 本地语音终端，保留设备原有麦克风与唤醒词处理，替换 Alexa 客户端。动手前要核对型号和拆机要求。</p>
-<p><img alt="echo-dot-assist 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-002/echo-dot-assist.jpg" loading="lazy" /></p>
+<p><img alt="echo-dot-assist 项目预览" src="https://lovehin.github.io/tech-daily/images/issue-002/echo-dot-assist.jpg" loading="lazy" decoding="async" width="1200" height="600" /></p>
 <p><em>图：项目 GitHub</em></p>
 <p>3、<a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener nofollow">DSH Go</a></p>
 <p>把多种编程代理放进同一个客户端，支持手机上使用，也能通过 SSH 连接电脑。想在离开工位后接着看代理任务的人，可以看看它的接入方式。</p>
@@ -149,10 +163,12 @@
       <link>https://lovehin.github.io/tech-daily/issue-001.html</link>
       <guid isPermaLink="true">https://lovehin.github.io/tech-daily/issue-001.html</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator><![CDATA[lovehin]]></dc:creator>
+      <category><![CDATA[科技]]></category>
       <description><![CDATA[<p>这里记录每天值得分享的科技内容，午夜发布。</p>
 <h2>今日话题</h2>
 <p>本周四，<a href="https://www.ithome.com/1/047/332.htm" target="_blank" rel="noopener nofollow">荷兰阿姆斯特丹法院下达了一项判决</a>：Meta 必须停止在荷兰销售智能眼镜。这起诉讼由荷兰消费者协会和两家隐私权益组织提起，<a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands" target="_blank" rel="noopener nofollow">法院认定</a>，这种内置摄像头的眼镜让隐蔽拍摄变得太容易，对公众隐私构成"不可接受的威胁"，Meta 处理眼镜拍到的影像也违反了 GDPR。</p>
-<p><img alt="Ray-Ban Meta 智能眼镜" src="https://lovehin.github.io/tech-daily/images/issue-001/glasses.jpg" loading="lazy" /></p>
+<p><img alt="Ray-Ban Meta 智能眼镜" src="https://lovehin.github.io/tech-daily/images/issue-001/glasses.jpg" loading="eager" fetchpriority="high" decoding="async" width="1280" height="853" /></p>
 <p><em>图：The Verge</em></p>
 <p>若到 1 月 18 日还未执行判决，Meta 将面临每天 10 万欧元、最高 1000 万欧元的罚款。Meta 表示要上诉，说自己的产品符合欧洲的监管规定，隐私保护措施比任何智能手机都好。</p>
 <p>判决里最值得注意的，是法院对那盏录制提示灯的看法。Meta 一直说，眼镜开始录像时会亮灯，周围的人能看见。但法院认为这不够：灯太小、太容易被忽略，一个人站在地铁里，根本没法判断对面那位戴的到底是普通眼镜，还是正在录像的智能眼镜。更要命的是，按照这套设计，被拍的人得先自己发现问题、自己举证，才谈得上"被侵权"。</p>
@@ -163,7 +179,7 @@
 <p>规则总是慢于技术。智能手机用了十几年，人们才慢慢接受"公共场合随时被拍"；智能眼镜可能正在逼我们重新回答那个问题：在公共场合，我们还有多少不被记录的自由？</p>
 <h2>一句话新闻</h2>
 <p>1、<a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" target="_blank" rel="noopener nofollow">黄仁勋：英伟达将成为前沿 AI 模型公司</a></p>
-<p><img alt="黄仁勋" src="https://lovehin.github.io/tech-daily/images/issue-001/nvidia.jpg" loading="lazy" /></p>
+<p><img alt="黄仁勋" src="https://lovehin.github.io/tech-daily/images/issue-001/nvidia.jpg" loading="lazy" decoding="async" width="1280" height="720" /></p>
 <p><em>图：Vector Wire</em></p>
 <p>黄仁勋在 No Priors 播客里说，英伟达不再只卖芯片，也要做"前沿 AI 模型公司"：语言（Nemotron）、物理 AI（Cosmos）、机器人（Groot）、生物（BioNeMo）、交通（Alpamayo）五条开源模型线，并称除了语言，其他四个领域英伟达都已是前沿。语言模型则走开放联盟路线，Mistral 的第五代模型就建立在 Nemotron-4 之上。他还有一个更激进的打算：芯片不再出售，而是保留所有权、按使用收租。</p>
 <p>2、<a href="https://www.solidot.org/story?sid=86251" target="_blank" rel="noopener nofollow">Anthropic 新模型拒绝回答数学问题</a></p>
@@ -176,10 +192,10 @@
 <p>1、<a href="https://eieio.games/shellvetica/" target="_blank" rel="noopener nofollow">Shellvetica</a></p>
 <p>一个"用字体实现的类 Unix 操作系统"：没有 JavaScript，装上这套字体，在任意文本编辑器里键入 <code>$</code> 加命令，就能运行 <code>ls</code>、<code>grep</code>、<code>ed</code> 这些 Unix 工具。作者说，它适合做点基本的数据处理和文本编辑。</p>
 <p>2、<a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener nofollow">reverse-api-engineer</a></p>
-<p><img alt="reverse-api-engineer" src="https://lovehin.github.io/tech-daily/images/issue-001/reverse-api-engineer.jpg" loading="lazy" /></p>
+<p><img alt="reverse-api-engineer" src="https://lovehin.github.io/tech-daily/images/issue-001/reverse-api-engineer.jpg" loading="lazy" decoding="async" width="1200" height="600" /></p>
 <p>把任意网站逆向成一个带类型的 API 客户端，支持 Claude Code、Codex、Cursor、OpenCode 等编程代理。目前已有 1 万多颗星。</p>
 <p>3、<a href="https://adam.am/saysans/" target="_blank" rel="noopener nofollow">Say Sans</a></p>
-<p><img alt="Say Sans 字体" src="https://lovehin.github.io/tech-daily/images/issue-001/say-sans.jpg" loading="lazy" /></p>
+<p><img alt="Say Sans 字体" src="https://lovehin.github.io/tech-daily/images/issue-001/say-sans.jpg" loading="lazy" decoding="async" width="1200" height="630" /></p>
 <p>一款给英语标发音的字体。它把单词里每个音用颜色和小字标出来：night 的 i 写成 eye，knight 的 k 是灰色的（不发音）。装上字体，就能"看见"一个词该怎么读。</p>
 <h2>言论</h2>
 <blockquote>

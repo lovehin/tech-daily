@@ -30,18 +30,27 @@ article hr{border:0;border-top:1px solid var(--border);margin:28px 0}
 .pager a{color:var(--muted)}
 .pager .grow{flex:1}
 .pager .next{text-align:right}
+.endnote{margin:26px 0 0;color:var(--muted);font-size:13.5px}
 footer.site{margin-top:10px;padding:22px 0 46px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer.site a{color:var(--muted)}
 /* index */
 .hero{padding:44px 0 6px}
 .hero h1{font-size:30px;margin:0 0 8px;letter-spacing:.06em}
-.hero p{margin:0;color:var(--muted)}
+.hero .tagline{margin:0}
+.hero-lead{max-width:38em;margin:12px 0 0;font-size:16px}
+.hero-meta{margin:10px 0 0;color:var(--muted);font-size:13px}
 .archive h2{font-size:15px;font-weight:600;color:var(--muted);margin:34px 0 8px;letter-spacing:.04em}
 .archive ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
-.archive li{display:flex;align-items:baseline;gap:12px;padding:11px 2px;border-bottom:1px solid var(--border)}
-.archive .no{flex:none;width:4.5em;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
-.archive .t{flex:1;font-size:16.5px}
+.archive li{display:flex;align-items:flex-start;gap:12px;padding:11px 2px;border-bottom:1px solid var(--border)}
+.archive .no{flex:none;width:4.5em;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;padding-top:2px}
+.archive-main{flex:1;min-width:0}
+.archive .t{font-size:16.5px}
+.archive .ex{margin:4px 0 0;color:var(--muted);font-size:13.5px;line-height:1.6}
 .archive .d{flex:none;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
 .leadbox{margin:26px 0 6px;padding:14px 16px;background:var(--soft);border:1px solid var(--border);border-radius:8px;font-size:14px;color:var(--muted)}
 .leadbox a{font-weight:600}
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:8px;top:8px;background:#fff;padding:6px 10px;border:1px solid var(--border);z-index:10}
+.faq h3{font-size:17px;margin:22px 0 6px}
+.faq p{margin:0 0 10px}
 @media (max-width:560px){body{font-size:16.5px}h1.issue-title{font-size:24px}.archive .d{display:none}}

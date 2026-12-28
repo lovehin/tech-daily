@@ -4,7 +4,10 @@
 
 - 在线阅读：<https://lovehin.github.io/tech-daily/>
 - RSS 订阅：<https://lovehin.github.io/tech-daily/feed.xml>
+- JSON Feed：<https://lovehin.github.io/tech-daily/feed.json>
+- 关于本刊：<https://lovehin.github.io/tech-daily/about.html>
 - 开源仓库：<https://github.com/lovehin/tech-daily>
+- 给 AI 读的站点说明：<https://lovehin.github.io/tech-daily/llms.txt>
 
 ## 每期结构
 

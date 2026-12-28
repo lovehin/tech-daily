@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures as cf
 import json
+import os
 import re
 import subprocess
 import sys
@@ -232,15 +233,39 @@ def main() -> int:
 
     pushed = False
     if not args.no_push:
+        def _git_push(extra_args, env=None):
+            try:
+                return subprocess.run(
+                    ["git", *extra_args, "push", "origin", "main"],
+                    cwd=ROOT, capture_output=True, text=True, timeout=120, env=env,
+                )
+            except subprocess.TimeoutExpired:
+                return None
+
         for attempt in range(3):
-            pp = subprocess.run(["git", "push", "origin", "main"], cwd=ROOT, capture_output=True, text=True)
-            if pp.returncode == 0:
+            pp = _git_push([])
+            if pp is not None and pp.returncode == 0:
                 pushed = True
                 break
-            print(f"push 失败（{attempt + 1}/3）：", (pp.stderr or "")[-300:])
+            err = "timeout" if pp is None else (pp.stderr or "")[-300:]
+            print(f"push 失败（{attempt + 1}/3）：", err)
             time.sleep(15)
         if not pushed:
-            print("FAIL: git push 三次都失败（本地已提交）")
+            # 全局代理抖动时改直连再试（清掉代理环境变量 + git -c http.proxy=）
+            env = os.environ.copy()
+            for k in ("https_proxy", "http_proxy", "HTTPS_PROXY", "HTTP_PROXY", "all_proxy", "ALL_PROXY"):
+                env.pop(k, None)
+            for attempt in range(2):
+                pp = _git_push(["-c", "http.proxy="], env=env)
+                if pp is not None and pp.returncode == 0:
+                    pushed = True
+                    print("push 成功（直连）")
+                    break
+                err = "timeout" if pp is None else (pp.stderr or "")[-300:]
+                print(f"直连 push 失败（{attempt + 1}/2）：", err)
+                time.sleep(10)
+        if not pushed:
+            print("FAIL: git push 多次都失败（本地已提交）")
             return 1
 
     # 通知 IndexNow：等 GitHub Pages 部署好（最多 150 秒），失败不影响发布

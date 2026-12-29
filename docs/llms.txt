@@ -13,9 +13,10 @@
 - 授权：CC BY-NC-ND 4.0（内容） / MIT（代码）
 
 ## 最新一期
-- [第 5 期：一家出版社，半个科学界](https://lovehin.github.io/tech-daily/issue-005.html)
+- [第 6 期：电脑被悄悄查了一遍](https://lovehin.github.io/tech-daily/issue-006.html)
 
 ## 往期
+- [第 6 期：电脑被悄悄查了一遍](https://lovehin.github.io/tech-daily/issue-006.html)
 - [第 5 期：一家出版社，半个科学界](https://lovehin.github.io/tech-daily/issue-005.html)
 - [第 4 期：旧模型会走进笔记本](https://lovehin.github.io/tech-daily/issue-004.html)
 - [第 3 期：没有服务器的网络](https://lovehin.github.io/tech-daily/issue-003.html)

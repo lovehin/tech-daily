@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://lovehin.github.io/tech-daily/</loc><lastmod>2026-12-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lovehin.github.io/tech-daily/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://lovehin.github.io/tech-daily/about.html</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
+  <url>
+    <loc>https://lovehin.github.io/tech-daily/issue-007.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-007/glibc-su.jpg</image:loc><image:title>su 的报错信息被 OUTPUT_CHARSET 改写</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-007/marlin.jpg</image:loc><image:title>Marlin 项目预览</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-007/typingve.jpg</image:loc><image:title>TypingVE 的光标键位</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-007/voxcpm.jpg</image:loc><image:title>VoxCPM2 项目预览</image:title></image:image>
+  </url>
   <url>
     <loc>https://lovehin.github.io/tech-daily/issue-006.html</loc>
     <lastmod>2026-12-30</lastmod>

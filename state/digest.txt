@@ -1,111 +1,115 @@
-# 候选素材 2026-12-30 · 181 条
-来源： Hacker News=40 | GitHub Trending=11 | 少数派=10 | IT之家=20 | 爱范儿=20 | The Verge=10 | WIRED=20 | Ars Technica=20 | Solidot=20 | GitHub Blog=10 | The Register=失败: not well-formed (invalid token): line 7, column 22 | TechCrunch=20
+# 候选素材 2026-12-31 · 186 条
+来源： Hacker News=40 | GitHub Trending=16 | 少数派=10 | 爱范儿=20 | IT之家=20 | The Verge=10 | Ars Technica=20 | WIRED=20 | The Register=失败: not well-formed (invalid token): line 7, column 22 | TechCrunch=20 | GitHub Blog=10 | Solidot=20
 
 ## Hacker News 头版（按分数）
-- [1940分] Time to DeClaude | https://de-claude.net/
-- [1079分] Check if Claude Desktop's hidden device check ran on your computer | https://github.com/LayoutXML/Umber-Finch-check
-- [968分] Removing a fraud prevention test from Claude | https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
-- [955分] Linux man-pages are no longer maintained due to lack of funding | https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
-- [939分] Claymation with Three.js | https://github.com/fournarin/claymation
-- [804分] The Mind of a DeepSeek Engineer | https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
-- [560分] OpenRouter for Uncensored Models | https://openuncensored.com
-- [550分] What will enter the public domain in 2027? | https://publicdomainreview.org/features/entering-the-public-domain/2027/
-- [473分] Google says attacker copied Gemini 4 Hydrogen and Carbon code | https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-- [421分] Sony updates PlayStation privacy policy with AI rules users can't opt out of | https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
-- [356分] Anthropic removes Claude feature that silently scanned your devices | https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
-- [319分] The recovery of the Morris Worm's original source code, after 38 years | https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
-- [303分] Humane | https://www.yanirnulman.com/humane
-- [234分] Mosquito biting preferences at a large music festival | https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875
-- [199分] Lockfree Programming: A Mental Model | https://xorvoid.com/lockfree_programming_a_mental_model.html
-- [188分] Those times the US military tried to shoot down the planet Venus | https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html
-- [168分] Gratitude in the Time of Private Equity | https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/
-- [152分] I'm starting to feel like I need a lawyer present when talking to Claude | https://twitter.com/dennisivy11/status/2137618379943084101
+- [1721分] Unauthorized exfiltration from a testing environment | https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+- [1289分] A 26-year-old glibc bug that gives you root without a password | https://wakefield.co/research/glibc-local-privilege-escalation
+- [990分] Claude Opus 5.6 silently sabotaged project over its own ethical judgments | https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
+- [841分] Europe's Electricity, Live | https://380kv.eu/
+- [759分] Ask HN: Is requiring Full Disk Access for a coding test normal now? | https://news.ycombinator.com/item?id=51090202
+- [713分] Ask HN: Best short but information dense books? | https://news.ycombinator.com/item?id=51109767
+- [648分] Why is everyone making the same game? | https://hkattelu.com/blog/why-is-everyone-making-the-same-game/
+- [572分] Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s | https://github.com/simeronAI/marlin
+- [373分] Japan engineer behind QR code drew inspiration from Go board games with father | https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c
+- [362分] The next wave of software innovation will come from removing layers | https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers
+- [345分] Times the US military tried to shoot down the planet Venus | https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html
+- [343分] Happy 17th Birthday to Krebsonsecurity.com | https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+- [289分] Small, quirky, needy: building language models from scratch [video] | https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch
+- [274分] 1700 rave tapes from 1988-1995 uploaded to Internet Archive | https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to
+- [269分] ConfusedTCP: Linux remote kernel memory corruption on default configuration | https://www.openwall.com/lists/oss-security/2026/12/29/9
+- [265分] Troomi: “Military-grade security” for kids, zero-grade security in practice | https://pentester.ca/blog/troomi
+- [253分] We have forgotten that privacy is a means, not a goal [video] | https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal
+- [250分] Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM | https://john-leitch.github.io/win31.html
 
 ## GitHub Trending 今日
-- 0x0funky/agent-sprite-forge（Python · +2,028 stars today）— Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you  | https://github.com/0x0funky/agent-sprite-forge
-- BitterSecurity/Decepticon（Python · +2,514 stars today）— Autonomous Hacking Agent for Red Team | https://github.com/BitterSecurity/Decepticon
-- Thysrael/Horizon（Python · +1,223 stars today）— 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 | https://github.com/Thysrael/Horizon
-- thisnick/agent-wechat（Rust · +1,875 stars today）— Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 | https://github.com/thisnick/agent-wechat
-- shinyobjectz/raea（TypeScript · +222 stars today）— Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React an | https://github.com/shinyobjectz/raea
-- infiniflow/ragflow（Go · +273 stars today）— RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into co | https://github.com/infiniflow/ragflow
-- Panniantong/Agent-Reach（Python · +1,682 stars today）— Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub,  | https://github.com/Panniantong/Agent-Reach
-- mattpocock/skills（Shell · +1,073 stars today）— Skills for Real Engineers. Straight from my .agents directory. | https://github.com/mattpocock/skills
-- pbakaus/impeccable（Rust · +528 stars today）— The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and  | https://github.com/pbakaus/impeccable
-- HeyPuter/everything（JavaScript · +865 stars today）— We're rebuilding and open-sourcing the world’s software from scratch. | https://github.com/HeyPuter/everything
-- NousResearch/hermes-agent（Python · +365 stars today）— The agent that grows with you | https://github.com/NousResearch/hermes-agent
+- cursor/plugins（TypeScript · +2,631 stars today）— Cursor plugin specification and official plugins | https://github.com/cursor/plugins
+- 0x0funky/agent-sprite-forge（Python · +2,252 stars today）— Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you  | https://github.com/0x0funky/agent-sprite-forge
+- mattpocock/skills（Shell · +1,703 stars today）— Skills for Real Engineers. Straight from my .agents directory. | https://github.com/mattpocock/skills
+- OpenBMB/VoxCPM（Python · +487 stars today）— VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-L | https://github.com/OpenBMB/VoxCPM
+- pbakaus/impeccable（Rust · +1,077 stars today）— The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and  | https://github.com/pbakaus/impeccable
+- BitterSecurity/Decepticon（Python · +2,028 stars today）— Autonomous Hacking Agent for Red Team | https://github.com/BitterSecurity/Decepticon
+- infiniflow/ragflow（Go · +626 stars today）— RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into co | https://github.com/infiniflow/ragflow
+- thisnick/agent-wechat（HTML · +978 stars today）— Paused. Updates: thisnick.me/updates | https://github.com/thisnick/agent-wechat
+- coreyhaines31/marketingskills（JavaScript · +375 stars today）— Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth enginee | https://github.com/coreyhaines31/marketingskills
+- opendatalab/MinerU（Python · +487 stars today）— Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic | https://github.com/opendatalab/MinerU
+- firecrawl/firecrawl（TypeScript · +504 stars today）— Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to th | https://github.com/firecrawl/firecrawl
+- obra/superpowers（Shell · +584 stars today）— An agentic skills framework & software development methodology that works. | https://github.com/obra/superpowers
+- physicsdolphin/nv-uefi-unlocker（Rust · +1,217 stars today）— UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bo | https://github.com/physicsdolphin/nv-uefi-unlocker
+- yushui2022/Moltskin-Browser（Python · +600 stars today）— Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & | https://github.com/yushui2022/Moltskin-Browser
+- NousResearch/hermes-agent（Python · +779 stars today）— The agent that grows with you | https://github.com/NousResearch/hermes-agent
 
 ## 少数派（10 条）
-- 社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单 — 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon 查看全文 | https://sspai.com/post/121846
-- 对话 INFTYLAB：一个「设计师团队」的产品哲学 — 和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文 | https://sspai.com/post/121807
-- App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你 — 我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文 | https://sspai.com/post/120982
-- 派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等 — 少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文 | https://sspai.com/post/121835
-- 派评 | 近期值得关注的 App — >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文 | https://sspai.com/post/121804
-- 教育的新目标，绝不是换套题来做 — 去感受另一种教育，去成就另一种人。 查看全文 | https://sspai.com/post/121710
+- 抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道 — Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文 | https://sspai.com/post/121517
+- 看什么·特别篇 | 为你的 2026 年度最佳颁个奖 — 分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。 查看全文 | https://sspai.com/post/121770
+- 《明日公园·少数派播客》特辑已经上线，欢迎订阅 — 少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。 查看全文 | https://sspai.com/post/121876
+- App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标 — 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。 查看全文 | https://sspai.com/post/121562
+- 派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等 — 腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。 查看全文 | https://sspai.com/post/121914
+- 社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单 — 除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文 | https://sspai.com/post/121846
 
 ## IT之家（20 条）
-- 没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片 — IT之家 12 月 29 日消息，今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— Xiaomi 18 Fold 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（ 本月初，该机全版本涨价 1000 元，起售价升至 11999 元 ）。 ▲ IT之家实拍： | https://www.ithome.com/1/049/436.htm
-- 比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王” — IT之家 12 月 29 日消息，本月早些时候，比亚迪腾势汽车宣布，旗下腾势 Z 以 6 分 50 秒 964 的成绩，拿下量产电车纽北圈速第一，在世界最严苛的赛道上刷新了全球超跑的新纪录。 腾势汽车官方今日还宣布，除德国纽北外， 腾势 Z 还以量产规格在国内五大赛道全部登顶 ， | https://www.ithome.com/1/049/434.htm
-- 万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事” — IT之家 12 月 29 日消息，魅族 AI 小方块已定档 1 月 6 日 14:30 发布。根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。 DreamGoGo 创 | https://www.ithome.com/1/049/433.htm
-- 发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》 — IT之家 12 月 29 日消息，据游戏媒体 Game Rant 美国东部时间 12 月 29 日报道，尽管《侠盗猎车手 6》（Grand Theft Auto 6，简称《GTA 6》）上月发售后打破了多项纪录，但其在直播平台 Twitch 上的观众人数目前已被前作《GTA 5》 | https://www.ithome.com/1/049/432.htm
-- 漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日 — IT之家 12 月 29 日消息，漫威最新电影《复仇者联盟 5：毁灭之日》官宣密钥延期， 延长上映至 2027 年 2 月 15 日 。本片已于 2026 年 12 月 16 日在国内上映，据猫眼专业版数据， 截至当前累计票房 10.20 亿 。 IT之家注：《复仇者联盟 5》讲 | https://www.ithome.com/1/049/431.htm
-- 元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付 — IT之家 12 月 29 日消息，乐享科技旗下 Zeroth 元点机器人今日在苏州举行 5,000 台人形机器人量产下线交付仪式。官方表示，这一节点标志着 元点 M1 成为全球首款达成这一量产规模的消费级人形机器人 。 目前，乐享科技已累计完成百余项原创专利布局，其中发明专利占比 | https://www.ithome.com/1/049/430.htm
+- 拓竹 CEO 陶冶回应大疆前员工竞业纠纷，晒出自己与大疆签的竞业协议、名单涉 202 家企业 — IT之家 12 月 30 日消息，针对大疆前员工跳槽拓竹引发的竞业纠纷，拓竹 CEO 陶冶 12 月 30 日晚在知乎发文回应。 公开资料显示，陶冶曾在大疆工作约八年，先后担任动力系统部门经理、Mavic Pro 产品经理及消费级无人机事业部负责人。2020 年，陶冶离开大疆，创 | https://www.ithome.com/1/050/059.htm
+- AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现 — IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元 （IT之家注：现汇率约合 13.36 亿元人民币） ，扫描超 | https://www.ithome.com/1/050/058.htm
+- 华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能 — IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分屏窗口等功能。 ▲ IT之家开箱：华为 Mat | https://www.ithome.com/1/050/057.htm
+- 腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运 — IT之家 12 月 30 日消息，《矩阵：零日危机》运营团队今日宣布，由于业务调整，腾讯将于 2027 年 3 月 2 日 11 点正式停止《矩阵：零日危机》在中国大陆地区的运营。 《矩阵：零日危机》是一款融合了虚拟多元世界题材的合作射击 PVE 端游，研发方为无端科技旗下的 P | https://www.ithome.com/1/050/056.htm
+- Steam 公布 2026 年度最佳游戏榜单：仅一款今年新作跻身玩家人数前 12 名 — IT之家 12 月 30 日消息，Valve 今日公布了 Steam 2026 年度最佳榜单 ，揭晓了今年平台上收入最高、玩家人数最多的游戏。 尽管今年有多款重磅新作发售，但老游戏依然占据着 Steam 玩家群体的主导地位。 在年度收入最高的 12 款游戏中，有 5 款是今年发售 | https://www.ithome.com/1/050/055.htm
+- 三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅 — IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，由于市场对人工智能（AI）前景的担忧加剧，给存储芯片利润前景蒙上阴影，三星电子股价创下自 2000 年以来的最差单季表现。 周三（12 月 30 日）是韩国股市 2026 年的最后一个交易日。三星电子股价 | https://www.ithome.com/1/050/054.htm
 
 ## 爱范儿（20 条）
-- 100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R — 好开需要试过才懂，但快不需要解释。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign
-- 刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手 — 为我而生，由我创造。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign
-- 极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人 — 农业的未来也需要机械化智能化。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign
-- 当 AI 成为密码学「破壁人」，手机安全的底牌是什么？ — 全球密码体系加速迁移，移动终端该如何应对？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign
-- 建议连夜卸载 Claude，这才叫 AI 安全 — 谁允许你偷偷检查我电脑了？？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign
-- 早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架 — · 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign
+- 生活没有那么多大事，但每一件小事都值得好好拍 — 一年里的几件大事决定了人生的履历，散落在三百多天里的小事，才决定了这一年的质地。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign
+- 边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5 — 国产实时交互 AI 又进化了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign
+- 「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级 — Make 阿维塔 Great Again. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign
+- 真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾 — 功夫再高，也怕菜刀 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign
+- 早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体 — · 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA #欢迎关注爱范儿官方微信公众号：爱范儿（微信号 | https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign
+- 2027 国补最全解读：买手机的抓紧，买车的再等等！ — 手机、家电即将退场，想买要趁早 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 | https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign
 
 ## Solidot（20 条）
-- 中国在 2026 年完成 99 次发射 — 中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能 | https://www.solidot.org/story?sid=86290
-- 主流媒体的评论版面出现越来越多的 AI 生成内容 — 美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格 | https://www.solidot.org/story?sid=86289
-- 拒绝退休的 NetBSD — NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然 | https://www.solidot.org/story?sid=86288
-- LinkedIn 变成约会平台 — 职业社交平台 LinkedIn 一直试图阻止用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有 | https://www.solidot.org/story?sid=86287
-- 《城市之光》将进入公有领域 — 每年都会有一批新作品进入公有领域，根据不同国家的版权政策：美国是作品发表 95 年之后，这意味着 1931 年发表的作品将于 2027 年进入公有领域；英国、澳大利亚等国是作者去世 70 年后，即 1956 年去世的作者作品进入公有领域；包括中国在内的亚洲多国是作者去世后 50  | https://www.solidot.org/story?sid=86285
-- 时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长 — 时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可 | https://www.solidot.org/story?sid=86284
+- 监控视频拍到熊本地震断层破裂瞬间 — 7 月 28 日傍晚，日本南部发生 6.8 级地震。这场熊本地震由日奈久断层滑动引发，该断层横穿九州岛，菲律宾海板块正在此处向欧亚板块下方俯冲。地震产生的地震波撼动整座岛屿，数百栋建筑被毁，39 人遇难。超过 120 万人感受到强烈震动，部分震感远传至韩国。日本东京大学的研究人员 | https://www.solidot.org/story?sid=86299
+- 自然网站恢复上线 — 期刊出版商施普林格·自然(Springer Nature)旗下平台 nature.com 和 Springer Nature Link 在下线超过五天之后恢复了上线。随着最后检查工作的完成，平台其他功能也将陆续恢复。此外，其科研论文的出版将于本周恢复；有关新提交的稿件，将在未来几 | https://www.solidot.org/story?sid=86298
+- Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货 — 根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀 | https://www.solidot.org/story?sid=86297
+- 原昌宏从围棋中获得 QR 码的灵感 — 日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。1980 年他开始在电装工作时，其任务是开发条形码读取器。他开发的读取器在便利店、汽车制造和零售业广泛使用，但条形码的局限性也很快凸显出来。使用者抱怨条形码承载的信息量 | https://www.solidot.org/story?sid=86296
+- AI 音乐人在 Spotify 上大量流失听众 — 对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77  | https://www.solidot.org/story?sid=86295
+- glibc 发现有 26 年历史的无密码本地 root 提权漏洞 — 广泛使用的 GNU libc 库（glibc）被发现了一个有 26 年历史的、无需密码就能在本地获得 root 权限的漏洞。 问题的根源是 glibc 对环境变量 OUTPUT_CHARSET 的处理不当，组合其它缺陷，攻击者很容易就能获得 root 权限。使用 glibc 的发 | https://www.solidot.org/story?sid=86294
 
 ## The Verge（10 条）
-- The Aeon Pro is an elite controller for the gamer who has everything else — SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced | https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review
-- A new app tries to redefine your relationship with phone calls — Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a ph | https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks
-- PlayStation has been training AI on your personal data for months — Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months d | https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
-- Claude’s office suite is a logical step toward workplace slopification — Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not  | https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
-- A guide to Congress’ big plans for Big Tech — Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put th | https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
-- The movies we couldn’t stop talking about in 2026 — 2026 really brought new meaning to "let's all go to the movies." Sure, there were (as always) IP-driven four-quadrant hits with something fo | https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important
+- Snapchat will add a 90-minute time limit for teens as part of child safety settlement — Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed  | https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+- Google’s Gemini AI code breach is being investigated by the FBI — The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI m | https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+- SwitchBot’s new AI Art Frame made me rethink color E Ink — Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has  | https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on
+- Nvidia funded an explosion of AI companies — now it might leave them hanging — Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuo | https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
+- The year AI hacked it all — 2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the | https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
+- Google pulls yet another Pixel AI feature that it hyped at launch — After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better p | https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
 
 ## TechCrunch（20 条）
-- The 18 top logistics and industrial startups from Disrupt Startup Battlefield — Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and indu | https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/
-- AI will get cheaper to use, and pricier to build, in 2027 — AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027,  | https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
-- The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield — While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are no | https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/
-- AI’s gift to workers in 2027 could be more security holes to patch — AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand | https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
-- Can a word-guessing game keep AI under control? — Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. | https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
-- Megaspeed now faces criminal charges in Singapore — Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers  | https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
+- Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare — While both have plenty to offer, there are differences that could make one a better fit than the other for you. | https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/
+- How to get the AI pop-ups in your Google Docs to go away — Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away. | https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
+- The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield — Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, | https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/
+- Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture — If you think anything is private anymore, ask Alexandr Wang how his day is going. | https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
+- We dug, we pestered, we published: our favorite scoops of 2026 — Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and clima | https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
+- XPeng CEO says humanoid robots could become more profitable than its cars — XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its  | https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
 
 ## Ars Technica（20 条）
+- Customers paid the price for smart gadget companies’ growing pains in 2026 — Op-ed: A fridge should keep food cold, even without the latest software. | https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/
+- Prediction markets in 2026: We don't offer gambling. Judges: Yes you do. — One court after another rejects claim that sports event contracts aren't gambling. | https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/
+- Politics overrules personal experience: partisanship and antidepressants — Reading people info on RFK Jr.'s statements makes an existing polarization worse. | https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/
+- Eggs survive 13-meter drop thanks to sponge soaked in hydrogel — Five out of six times, the egg (including the yolk) was still intact after impact. | https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/
 - A look ahead at health news to watch in 2027 after a brutal year with RFK Jr. — There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda. | https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/
 - Film Technica: Our top picks for the best films of 2026 — Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything. | https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/
-- Trump's attempts to prop up coal aren't working — Coal is down over 6% from a year ago, with wind and solar still expanding. | https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/
-- Scientists turned fish cells into lasers — No word on whether the fish were ill-tempered, before or after the lasers. | https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/
-- Why zombie-ant corpses linger longer — Infected ant cadavers lasted months longer than other infected arthropod remains. | https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/
-- Big scientific publisher down for five days due to cybersecurity incident — So far, no details on what's gone wrong, or schedule for restoring access. | https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/
 
 ## The Register（0 条）
 
 ## WIRED（20 条）
-- Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared — I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s  | https://www.wired.com/story/dell-xps-13-vs-surface-laptop/
-- iFixit’s Workbench Is a Repair Shop on Your Phone — The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained. | https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/
-- Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks — Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook. | https://www.wired.com/story/chromebooks-vs-windows-laptops/
-- I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned — It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing. | https://www.wired.com/story/arcteryx-sperro-sv-system-0/
-- Getting Government Contracts Is the New Government Efficiency — More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects a | https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/
-- Get Ready for AI in Your Brain — AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs. | https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/
+- Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’ — Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing clo | https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/
+- Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot — Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur. | https://www.wired.com/story/best-pet-hair-vacuums/
+- AI Agents Are Destroying Online Privacy in Entirely New Ways — If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life. | https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/
+- Focal Diva Mezza Utopia Review: A Class of One — The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot. | https://www.wired.com/review/focal-diva-mezza-utopia/
+- The Year That MAHA Crashed and Burned — Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks. | https://www.wired.com/story/expired-tired-wired-maha-waning-influence/
+- This Google Earth Alternative for the Mac Is Totally Free to Use — If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz. | https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/
 
 ## GitHub Blog（10 条）
+- Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong — The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI ag | https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
 - Re-architecting GitHub’s DNS: Building a simpler, more resilient stack — When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authorita | https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
 - What if your data analytics agent can learn in between requests? — This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appe | https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
 - Highlights from Git 2.98 — Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the pr | https://blog.github.com/open-source/git/highlights-from-git-2-98/
 - These are the Copilot skills GitHub employees use every day — Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot ski | https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/
 - Adding custom CodeQL queries to Code Scanning — Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning a | https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
-- How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day — Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automa | https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
 
 完整 JSON：/volume1/workspace/code/tech-daily/state/candidates.json

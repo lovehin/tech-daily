@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://lovehin.github.io/tech-daily/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lovehin.github.io/tech-daily/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://lovehin.github.io/tech-daily/about.html</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
+  <url>
+    <loc>https://lovehin.github.io/tech-daily/issue-008.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-008/pqc.jpg</image:loc><image:title>联合声明配图</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-008/whatsapp.jpg</image:loc><image:title>WhatsApp 分析记录示意</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-008/skills.jpg</image:loc><image:title>mattpocock/skills</image:title></image:image>
+    <image:image><image:loc>https://lovehin.github.io/tech-daily/images/issue-008/maigret.jpg</image:loc><image:title>maigret</image:title></image:image>
+  </url>
   <url>
     <loc>https://lovehin.github.io/tech-daily/issue-007.html</loc>
     <lastmod>2026-12-31</lastmod>

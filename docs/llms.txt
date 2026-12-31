@@ -13,9 +13,10 @@
 - 授权：CC BY-NC-ND 4.0（内容） / MIT（代码）
 
 ## 最新一期
-- [第 7 期：老代码不会自己变安全](https://lovehin.github.io/tech-daily/issue-007.html)
+- [第 8 期：椭圆曲线要提前退役](https://lovehin.github.io/tech-daily/issue-008.html)
 
 ## 往期
+- [第 8 期：椭圆曲线要提前退役](https://lovehin.github.io/tech-daily/issue-008.html)
 - [第 7 期：老代码不会自己变安全](https://lovehin.github.io/tech-daily/issue-007.html)
 - [第 6 期：电脑被悄悄查了一遍](https://lovehin.github.io/tech-daily/issue-006.html)
 - [第 5 期：一家出版社，半个科学界](https://lovehin.github.io/tech-daily/issue-005.html)
